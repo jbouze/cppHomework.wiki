@@ -1,7 +1,7 @@
 ```
 Author: jbouze
-Branch: fortune
-Commit: 544091a5925d406b17c0cc8b53827f324f5ad212
+Branch: useMap
+Commit: 5a65cb2fd4a8db18055a972ea1c58dc7e2a8602d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
