@@ -1,7 +1,7 @@
 ```
 Author: jbouze
 Branch: fortune
-Commit: f4f909e24b3217d36c67d275b5a6344367334686
+Commit: 81f07689cdb2cb94ba84e2245a66791bd7b57916
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,30 +10,47 @@ Commit: f4f909e24b3217d36c67d275b5a6344367334686
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
-| Homework 2 | Fortune teller | Build binary | ❌ |
+| Homework 2 | Fortune teller | Build binary | ✅ |
+|  |  | Fortune telling checks out for you in spring | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Build binary</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 13
 
-**`stderr`**
-```css
-fortune_teller.cpp:10:12: error: ‘array’ has not been declared in ‘std’
-   10 | using std::array;
-      |            ^~~~~
-fortune_teller.cpp: In function ‘std::string getEnding(std::string)’:
-fortune_teller.cpp:62:5: error: ‘array’ was not declared in this scope
-   62 |     array<string, 3UL> endings = {
-      |     ^~~~~
-fortune_teller.cpp:62:17: error: expected primary-expression before ‘,’ token
-   62 |     array<string, 3UL> endings = {
-      |                 ^
-fortune_teller.cpp:62:24: error: ‘endings’ was not declared in this scope
-   62 |     array<string, 3UL> endings = {
-      |                        ^~~~~~~
+**`Input`**
+```
+echo You spring fearless clever | ./fortune_teller
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -4,4 +4,6 @@
+
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
++
++Here is your description:
+ You, the clever STL guru that eats UB for breakfast
+
+```
+
+**`stdout`**
+```
+Welcome to the fortune teller program!
+Please enter your name:
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
