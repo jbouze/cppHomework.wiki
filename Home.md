@@ -1,7 +1,7 @@
 ```
 Author: jbouze
 Branch: trial
-Commit: 5617c6117ed2e5471be8b8a50245629dc4d8fe02
+Commit: 62c349e7196867c9b3bde06be5fa5e65c3515ceb
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,21 +13,47 @@ Commit: 5617c6117ed2e5471be8b8a50245629dc4d8fe02
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
-| Homework 3 | Guessing game | Build binary | ❌ |
+| Homework 3 | Guessing game | Build binary | ✅ |
+|  |  | Guess 1 out of 1 numbers | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 3 | Guessing game | Build binary</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 13
 
-**`stderr`**
-```css
-guessing_game.cpp:3:10: fatal error: myRandom.h: No such file or directory
-    3 | #include "myRandom.h"
-      |          ^~~~~~~~~~~~
-compilation terminated.
+**`Input`**
+```
+echo 1 1 1 | ./guessing_game
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -3,5 +3,4 @@
+
+ Please provide the smallest number:
+ Please provide the largest number:
+ I've generated a number. Try to guess it!
+-Please provide the next guess:
+-You've done it! You guessed the number 1 in 1 guesses!
++Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
+
+```
+
+**`stdout`**
+```
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number:
+Please provide the largest number:
+I've generated a number. Try to guess it!
+Please provide the next guess:
+You've done it! You guessed the number 1 in 1 guesses!
 
 ```
 
